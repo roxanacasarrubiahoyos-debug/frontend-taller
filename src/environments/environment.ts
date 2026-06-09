@@ -1,6 +1,6 @@
 export const environment = {
   production: false,
-  apiUrl:'https://backend-taller-production-a311.up.railway.app',
+  apiUrl:'https://web-production-71666.up.railway.app',
   stripePublishableKey: 'pk_test_51TfYnL4soY9Bxfp0SMkuf264nSPAyfLL1Xml15s4gSb5w7fONZjyx9yPC95DA3wDiYelf1pwpx6u35PYIpNcYcD00Ff3HyoA6',
   appVersion: '1.0.0',
   /** VAPID público (opcional; si vacío se obtiene del API). */
